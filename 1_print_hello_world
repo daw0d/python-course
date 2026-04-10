@@ -1,0 +1,38 @@
+# Lets write our first program with "print"
+
+print(" ")
+print("Hi this is my hello world Program")
+print(" ")
+
+"""
+multiple lines of comment can be written
+inbetween 3 double quotes
+And those will serve as comment
+"""
+
+# how "PRINT" works
+a = 3
+b = 3.9
+c = True
+d = "Dawood"
+
+# printing a variable (no quotes)
+print(a)
+# printing more variables at once
+print(a , b)
+# printing operations (within variables)
+print(a + b)
+# printing a string of text
+print("A string can be number; 1 or 9.8")
+# printing a {string} , {variables}
+print(a, "is the value a")
+# printing a {string} , {variables} , {operations}
+print("My name is" , d, "and my average grade is", a + b)
+# printing {multiple strings} at once + {vatiables}
+print("This is how " + "Print works " + "right", c)
+# Printing with + don't work for booleans
+print("This is how " + d + " with + Boolian dont work")
+# Printing with .format(vairable/s)
+print("{} This is how a {} print works".format(d, c))
+# printing with an f"string {variable}"
+print(f"{d} This is how a {b} f'string print works")
